@@ -2,7 +2,7 @@
 Changelog for package septentrio_gnss_driver
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-1.5.1 (Upcoming)
+Forthcoming
 ------------------
 * New features
     * Option to publish heading as IMU message (thanks @benmccann)
