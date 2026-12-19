@@ -318,6 +318,8 @@ elseif(ament_cmake_FOUND)
 
   install(DIRECTORY include/
     DESTINATION include/
+    PATTERN "typedefs_ros1.hpp" EXCLUDE
+    PATTERN "rosaic_node_ros1.hpp" EXCLUDE
   )
 
   install(DIRECTORY launch
