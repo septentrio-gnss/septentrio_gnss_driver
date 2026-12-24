@@ -1797,7 +1797,7 @@ namespace io {
                 svid_in_sync.push_back(
                     static_cast<int32_t>(measepoch_channel_type1.sv_id));
                 uint8_t type_mask =
-                    15; // We extract the first four bits using this mask.
+                    31; // The signal number is in bits 0-4 of Type.
                 if (((measepoch_channel_type1.type & type_mask) ==
                      static_cast<uint8_t>(1)) ||
                     ((measepoch_channel_type1.type & type_mask) ==
